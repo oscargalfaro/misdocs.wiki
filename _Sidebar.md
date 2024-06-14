@@ -1,1 +1,0 @@
-Ver tercer tema como se muestra en vista
