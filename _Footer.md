@@ -30,8 +30,22 @@ Si estás buscando actualizar todos los paquetes, incluido el kernel, y estás d
 nota: se debe reiniciar el servicio / VPS / SEVIDOR: 
 **sudo reboot**
 
-ACTUALIZACIÓN DE VERSIÓN SISTEMA OPERATIVO UBUNTU:
-Después de las actualizaciones
+
+Después de las actualizaciones realizar copia del sistema operativo
+Snapshot 
+de archivos ZFS, o btrfs subvolume snapshot para sistemas de archivos Btrfs. Aquí tienes ejemplos para cada uno:
+### TODO: SE DEBE INGRESAR PROCEDIMIENTO DE SNAPSHOT
+
+**ACTUALIZACIÓN DE VERSIÓN SISTEMA OPERATIVO UBUNTU:**
+
+**sudo do-release-upgrade** El comando sudo do-release-upgrade en Ubuntu se utiliza para actualizar el sistema a una nueva versión de Ubuntu. Este comando es específicamente diseñado para facilitar la actualización entre versiones principales de Ubuntu, como de una versión LTS a otra LTS o de una versión no LTS a la siguiente versión no LTS.
+
+Cuando ejecutas sudo do-release-upgrade, el sistema comprueba si hay una nueva versión de Ubuntu disponible. Si hay una nueva versión disponible y cumples con los requisitos necesarios (por ejemplo, tener suficiente espacio en disco y una conexión a internet estable), el comando guiará el proceso de actualización, descargará los paquetes necesarios, realizará cambios en la configuración del sistema según sea necesario y, finalmente, te preguntará si deseas proceder con la actualización.
+
+Durante el proceso de actualización, se pueden hacer preguntas al usuario para confirmar ciertas acciones, como la eliminación de paquetes obsoletos o la aceptación de cambios en archivos de configuración. Es importante revisar estas preguntas cuidadosamente antes de confirmar la actualización.
+
+Es recomendable realizar una copia de seguridad completa del sistema antes de ejecutar sudo do-release-upgrade para evitar la pérdida de datos en caso de cualquier problema durante la actualización.
+
 
 
 
